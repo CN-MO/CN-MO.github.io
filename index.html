@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CN-MO — Full-Stack Engineer · Resume</title>
   <meta name="description" content="CN-MO — Full-Stack Engineer with 4 years of experience. 183 real-world projects across AI agents, full-stack platforms, software analysis, data engineering and automation.">
-  <meta name="theme-color" content="#070b16">
+  <meta name="theme-color" content="#F4F1EA">
   <link rel="canonical" href="https://cn-mo.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cn-mo.github.io/">
@@ -26,69 +26,278 @@
     "jobTitle": "Full-Stack Engineer",
     "url": "https://cn-mo.github.io/",
     "image": "https://cn-mo.github.io/og-image.png",
+    "email": "mailto:2065298195@qq.com",
     "sameAs": ["https://github.com/CN-MO", "https://github.com/CN-MO/recc-releases"],
     "worksFor": { "@type": "Organization", "name": "Jinian Tech (寂念科技)" },
     "knowsAbout": ["Full-Stack Development", "AI Applications", "Software Analysis", "Data Engineering", "Automation", "3D Web"],
     "description": "Full-Stack Engineer with 4 years of experience. 183 real-world projects across AI agents, full-stack platforms, software analysis, data engineering and automation."
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23c084fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230b1224'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='url(%23g)'%3ECN%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316150F'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23F4F1EA'%3EC%3C/text%3E%3Crect x='44' y='40' width='10' height='10' fill='%23C8401B'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bg" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <a class="brand" href="#top">CN-MO</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#about" data-en="About" data-zh="关于">About</a>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="CN-MO home"><span class="brand-mark" aria-hidden="true"></span>CN-MO</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work" data-en="Work" data-zh="项目">Work</a>
       <a href="#experience" data-en="Experience" data-zh="经历">Experience</a>
-      <a href="#projects" data-en="Projects" data-zh="项目">Projects</a>
       <a href="#skills" data-en="Skills" data-zh="技能">Skills</a>
-      <a href="#contact" data-en="Contact" data-zh="联系">Contact</a>
+      <a href="#about" data-en="About" data-zh="关于">About</a>
     </nav>
-    <div class="nav-actions">
-      <button id="langToggle" class="btn ghost small" type="button" aria-label="Switch language">中文</button>
-      <button id="printBtn" class="btn primary small" type="button" data-en="Download PDF" data-zh="下载 PDF">Download PDF</button>
+    <div class="header-actions">
+      <button id="langToggle" class="chip-btn" type="button" aria-label="Switch language">中文</button>
+      <button id="themeToggle" class="chip-btn icon-btn" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button id="printBtn" class="btn btn-line btn-sm" type="button" data-en="Download PDF" data-zh="下载 PDF">Download PDF</button>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-inner">
-        <p class="eyebrow" data-en="Full-Stack Engineer · 4 Years of Experience" data-zh="全栈工程师 · 4 年开发经验">Full-Stack Engineer · 4 Years of Experience</p>
-        <h1>CN-MO</h1>
-        <p class="tagline" data-en="I design and ship production-grade software end to end — AI agent platforms, commercial full-stack products, software analysis tooling, data engineering and desktop automation." data-zh="端到端设计与交付生产级软件：AI Agent 平台、商业全栈产品、软件分析工具、数据工程与桌面自动化。">I design and ship production-grade software end to end — AI agent platforms, commercial full-stack products, software analysis tooling, data engineering and desktop automation.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects" data-en="View Projects" data-zh="查看项目">View Projects</a>
-          <a class="btn ghost" href="https://github.com/CN-MO" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn ghost" href="https://github.com/CN-MO/recc-releases" target="_blank" rel="noopener" data-en="RE-CC Releases" data-zh="RE-CC 发布版">RE-CC Releases</a>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div class="hero-main">
+          <p class="kicker-line">
+            <span class="pulse" aria-hidden="true"></span>
+            <span data-en="Available for new opportunities" data-zh="可接受新机会">Available for new opportunities</span>
+            <span class="slash" aria-hidden="true">/</span>
+            <span data-en="Hefei, China" data-zh="中国 · 合肥">Hefei, China</span>
+          </p>
+          <h1 class="hero-title">
+            <span data-en="Full-stack engineer building " data-zh="全栈工程师，做 ">Full-stack engineer building </span><em data-en="AI agents" data-zh="AI Agent">AI agents</em><span data-en=", platforms &amp; " data-zh="、">, platforms &amp; </span><span class="nw" data-en="" data-zh="全栈产品"></span><span data-en="" data-zh="与"></span><em data-en="developer tools" data-zh="开发者工具">developer tools</em><span data-en="." data-zh="。">.</span>
+          </h1>
+          <p class="hero-sub" data-en="I design and ship production-grade software end to end — from AI agent platforms and commercial full-stack products to software analysis workbenches, data pipelines and desktop automation." data-zh="端到端设计与交付生产级软件：从 AI Agent 平台、商业全栈产品，到软件分析工作台、数据流水线与桌面自动化。">I design and ship production-grade software end to end — from AI agent platforms and commercial full-stack products to software analysis workbenches, data pipelines and desktop automation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#work" data-en="Selected work" data-zh="精选项目">Selected work</a>
+            <a class="btn btn-line" href="https://github.com/CN-MO" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-line" href="mailto:2065298195@qq.com" data-en="Email" data-zh="邮箱">Email</a>
+            <a class="btn btn-line" href="https://github.com/CN-MO/recc-releases" target="_blank" rel="noopener" data-en="RE-CC Releases" data-zh="RE-CC 发布版">RE-CC Releases</a>
+          </div>
         </div>
-        <div class="stats">
-          <div class="stat"><span class="num">4</span><span class="label" data-en="Years Experience" data-zh="年开发经验">Years Experience</span></div>
-          <div class="stat"><span class="num">183</span><span class="label" data-en="Real-world Projects" data-zh="真实项目">Real-world Projects</span></div>
-          <div class="stat"><span class="num">11</span><span class="label" data-en="Domains" data-zh="技术领域">Domains</span></div>
-          <div class="stat"><span class="num">189,954</span><span class="label" data-en="Files Documented" data-zh="归档文件">Files Documented</span></div>
+
+        <dl class="spec" aria-label="Quick facts">
+          <div class="spec-row"><dt data-en="Location" data-zh="所在地">Location</dt><dd data-en="Hefei, China" data-zh="中国 · 合肥">Hefei, China</dd></div>
+          <div class="spec-row"><dt data-en="Experience" data-zh="经验">Experience</dt><dd data-en="4 years · Full-stack" data-zh="4 年 · 全栈">4 years · Full-stack</dd></div>
+          <div class="spec-row"><dt data-en="Focus" data-zh="方向">Focus</dt><dd data-en="AI · Full-stack · Tooling · Data" data-zh="AI · 全栈 · 工具 · 数据">AI · Full-stack · Tooling · Data</dd></div>
+          <div class="spec-row"><dt data-en="Status" data-zh="状态">Status</dt><dd class="ok" data-en="Open to opportunities" data-zh="可接受新机会">Open to opportunities</dd></div>
+          <div class="spec-row"><dt data-en="Archive" data-zh="归档">Archive</dt><dd data-en="183 projects · 189,954 files" data-zh="183 个项目 · 189,954 个文件">183 projects · 189,954 files</dd></div>
+        </dl>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label" data-en="Years of experience" data-zh="年开发经验">Years of experience</span></div>
+        <div class="stat"><span class="stat-num">183</span><span class="stat-label" data-en="Projects delivered" data-zh="交付项目">Projects delivered</span></div>
+        <div class="stat"><span class="stat-num">11</span><span class="stat-label" data-en="Technical domains" data-zh="技术领域">Technical domains</span></div>
+        <div class="stat"><span class="stat-num">189,954</span><span class="stat-label" data-en="Files archived" data-zh="归档文件">Files archived</span></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python<i>✦</i>TypeScript<i>✦</i>Go<i>✦</i>Java<i>✦</i>C#<i>✦</i>Rust<i>✦</i>PHP<i>✦</i>Next.js 16<i>✦</i>React 19<i>✦</i>Vue 3<i>✦</i>uni-app<i>✦</i>Spring Boot 3<i>✦</i>Laravel 12<i>✦</i>FastAPI<i>✦</i>Electron<i>✦</i>Babylon.js<i>✦</i>Three.js<i>✦</i>MCP<i>✦</i>Playwright<i>✦</i>Docker<i>✦</i>MySQL<i>✦</i>Redis<i>✦</i>ClickHouse<i>✦</i></span>
+        <span>Python<i>✦</i>TypeScript<i>✦</i>Go<i>✦</i>Java<i>✦</i>C#<i>✦</i>Rust<i>✦</i>PHP<i>✦</i>Next.js 16<i>✦</i>React 19<i>✦</i>Vue 3<i>✦</i>uni-app<i>✦</i>Spring Boot 3<i>✦</i>Laravel 12<i>✦</i>FastAPI<i>✦</i>Electron<i>✦</i>Babylon.js<i>✦</i>Three.js<i>✦</i>MCP<i>✦</i>Playwright<i>✦</i>Docker<i>✦</i>MySQL<i>✦</i>Redis<i>✦</i>ClickHouse<i>✦</i></span>
+      </div>
+    </div>
+
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <span class="kicker">01</span>
+        <h2 class="section-title" data-en="Selected Work" data-zh="精选项目">Selected Work</h2>
+        <span class="section-note" data-en="10 of 183 projects" data-zh="183 个项目中的 10 个">10 of 183 projects</span>
+      </div>
+
+      <div class="work">
+        <article class="work-item reveal">
+          <span class="work-num">01</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="RE-CC — Software Analysis Workbench" data-zh="RE-CC 软件分析工作台">RE-CC — Software Analysis Workbench</h3>
+            <p class="work-desc" data-en="Modular software analysis workbench: 87 Python tools, 147 MCP tools, 46 UI tools, a C# WPF multi-session console, a WebView2 shell and 65 documented cases." data-zh="模块化软件分析工作台：87 个 Python 工具、147 个 MCP 工具、46 个 UI 工具、C# WPF 多会话控制台、WebView2 桌面壳与 65 个实践案例。">Modular software analysis workbench: 87 Python tools, 147 MCP tools, 46 UI tools, a C# WPF multi-session console, a WebView2 shell and 65 documented cases.</p>
+            <p class="work-tags">Python · C# WPF · MCP · WebView2</p>
+          </div>
+          <span class="work-year">2026</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">02</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="NarraFork — AI Agent Platform" data-zh="NarraFork AI Agent 平台">NarraFork — AI Agent Platform</h3>
+            <p class="work-desc" data-en="Self-hosted AI agent collaboration platform: narrator, workspaces, projects, knowledge base, plugins, remote executors and gateway." data-zh="自托管 AI Agent 协作平台：Narrator、Workspace、Project、知识库、插件、远程执行器与 Gateway。">Self-hosted AI agent collaboration platform: narrator, workspaces, projects, knowledge base, plugins, remote executors and gateway.</p>
+            <p class="work-tags">TypeScript · Bun · Hono · React 19 · Go</p>
+          </div>
+          <span class="work-year">2026</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">03</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Education Question Bank Platform" data-zh="教育题库与 AI 出题平台">Education Question Bank Platform</h3>
+            <p class="work-desc" data-en="37-module platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank." data-zh="37 个模块的教育题库平台：内容入库、OCR 解析、46 万道 AI 生成题、1022 万条目录数据与 17,813 题知识点库。">37-module platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank.</p>
+            <p class="work-tags">Python · MySQL · Playwright · OCR</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">04</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Tonghui Rehab — Medical Platform" data-zh="童慧康复医疗平台">Tonghui Rehab — Medical Platform</h3>
+            <p class="work-desc" data-en="Multi-campus children's rehabilitation platform: 4-role mini-program (134 pages), admin console, official-account backend and 25 database migrations." data-zh="多校区儿童康复全栈平台：四角色小程序（134 页）、管理后台、公众号后台与 25 个数据库迁移。">Multi-campus children's rehabilitation platform: 4-role mini-program (134 pages), admin console, official-account backend and 25 database migrations.</p>
+            <p class="work-tags">Express 5 · Prisma · Vue 3 · uni-app</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">05</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Weihua — Smart Teaching System" data-zh="蔚华中学智慧教学系统">Weihua — Smart Teaching System</h3>
+            <p class="work-desc" data-en="Smart-teaching system with five learning-loop kernels, 44 tables, 50 smoke checks and one-command Docker Compose delivery." data-zh="智慧教学系统：五内核学习闭环、44 张表、50 项冒烟检查与 Docker Compose 一键交付。">Smart-teaching system with five learning-loop kernels, 44 tables, 50 smoke checks and one-command Docker Compose delivery.</p>
+            <p class="work-tags">Spring Boot 3 · MyBatis-Plus · Redis · Vue 3</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">06</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Dongdong Esports Platform" data-zh="东东电竞平台">Dongdong Esports Platform</h3>
+            <p class="work-desc" data-en="Esports club platform: mini-program client, 40-page admin dashboard, 54 services, 46 migrations and an Electron desktop app." data-zh="电竞俱乐部平台：小程序客户端、40 页管理后台、54 个服务、46 个迁移与 Electron 桌面端。">Esports club platform: mini-program client, 40-page admin dashboard, 54 services, 46 migrations and an Electron desktop app.</p>
+            <p class="work-tags">uni-app · Express · Knex · Electron</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">07</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Jinian 3D Site + AI Site Factory" data-zh="寂念 3D 官网 + AI 建站工厂">Jinian 3D Site + AI Site Factory</h3>
+            <p class="work-desc" data-en="Cinematic Babylon.js brand site — persistent canvas, camera director, liquid-glass shader — plus an AI site factory: 300 briefs → 279 sites → 108 packaged." data-zh="电影级 3D 品牌官网（持久画布、镜头导演、液态玻璃着色器）与 AI 建站工厂：300 份 brief → 279 个站点 → 108 个成品站。">Cinematic Babylon.js brand site — persistent canvas, camera director, liquid-glass shader — plus an AI site factory: 300 briefs → 279 sites → 108 packaged.</p>
+            <p class="work-tags">Next.js 16 · Babylon.js 9 · Tailwind 4</p>
+          </div>
+          <span class="work-year">2026</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">08</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="LifeOS — Life River" data-zh="人生河 LifeOS">LifeOS — Life River</h3>
+            <p class="work-desc" data-en="Local-first life-recording system: append-only facts across seven domains, 21 routers / 81 operations, 12 migrations and contract tests." data-zh="本地优先的人生记录系统：七域事实只追加、21 个路由 / 81 个操作、12 个迁移与契约测试。">Local-first life-recording system: append-only facts across seven domains, 21 routers / 81 operations, 12 migrations and contract tests.</p>
+            <p class="work-tags">FastAPI · MySQL 8 · Vanilla JS</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">09</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Aquant — Quant Trading System" data-zh="aquant A 股量化系统">Aquant — Quant Trading System</h3>
+            <p class="work-desc" data-en="A-share quant stack: market data engineering, features, strategy, risk, paper trading, backtests and a stock knowledge graph." data-zh="A 股量化系统：行情数据工程、特征、策略、风控、模拟交易、回测流水线与股票知识图谱。">A-share quant stack: market data engineering, features, strategy, risk, paper trading, backtests and a stock knowledge graph.</p>
+            <p class="work-tags">Python · NautilusTrader · Qlib · FastAPI</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+
+        <article class="work-item reveal">
+          <span class="work-num">10</span>
+          <div class="work-body">
+            <h3 class="work-title" data-en="Weidu — Video Toolbox" data-zh="维度视频工具箱">Weidu — Video Toolbox</h3>
+            <p class="work-desc" data-en="Automatic video editing toolbox (~47k LOC): subtitle extraction and removal, vocal separation, AI rewrite, dubbing and Jianying draft generation." data-zh="全自动剪辑工具箱（约 4.7 万行）：字幕提取与消除、人声分离、AI 改写、配音与剪映草稿生成。">Automatic video editing toolbox (~47k LOC): subtitle extraction and removal, vocal separation, AI rewrite, dubbing and Jianying draft generation.</p>
+            <p class="work-tags">Python · Gradio · ffmpeg · Whisper</p>
+          </div>
+          <span class="work-year">2025</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <span class="kicker">02</span>
+        <h2 class="section-title" data-en="Experience" data-zh="工作经历">Experience</h2>
+      </div>
+
+      <article class="role reveal">
+        <div class="role-head">
+          <div>
+            <h3 class="role-title" data-en="Full-Stack Engineer" data-zh="全栈工程师">Full-Stack Engineer</h3>
+            <p class="role-org" data-en="Jinian Tech · 寂念科技" data-zh="寂念科技 · Jinian Tech">Jinian Tech · 寂念科技</p>
+          </div>
+          <span class="role-period" data-en="2022 — Present · 4 years" data-zh="2022 — 至今 · 4 年">2022 — Present · 4 years</span>
+        </div>
+        <ul class="role-list">
+          <li data-en="Delivered 180+ real-world projects end to end across education, healthcare, e-commerce, esports, finance, AI and developer tooling." data-zh="端到端交付 180+ 真实项目，覆盖教育、医疗、电商、电竞、金融、AI 与开发者工具。">Delivered 180+ real-world projects end to end across education, healthcare, e-commerce, esports, finance, AI and developer tooling.</li>
+          <li data-en="Built and operated a 37-module education question-bank platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank." data-zh="搭建并运营 37 个模块的教育题库平台：内容入库、OCR 解析、46 万道 AI 生成题、1022 万条目录数据、17,813 题知识点库。">Built and operated a 37-module education question-bank platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank.</li>
+          <li data-en="Led full-stack delivery of multi-campus medical, smart-teaching, esports, CRM and SaaS platforms with Spring Boot, Express/Prisma, Laravel, Vue 3, uni-app and WeChat mini-programs." data-zh="主导医疗、智慧教学、电竞、CRM 与 SaaS 等多端全栈项目交付，技术栈覆盖 Spring Boot、Express/Prisma、Laravel、Vue 3、uni-app 与微信小程序。">Led full-stack delivery of multi-campus medical, smart-teaching, esports, CRM and SaaS platforms with Spring Boot, Express/Prisma, Laravel, Vue 3, uni-app and WeChat mini-programs.</li>
+          <li data-en="Designed and built RE-CC, a software analysis and developer tooling workbench with 87 Python tools (33.8k LOC), 147 MCP tools, a C# WPF console and 65 documented cases." data-zh="设计并实现 RE-CC 软件分析与开发者工具工作台：87 个 Python 工具（3.38 万行）、147 个 MCP 工具、C# WPF 控制台与 65 个实践案例。">Designed and built RE-CC, a software analysis and developer tooling workbench with 87 Python tools (33.8k LOC), 147 MCP tools, a C# WPF console and 65 documented cases.</li>
+          <li data-en="Built NarraFork, a self-hosted AI agent collaboration platform (TypeScript / Bun / Hono / React 19 / Drizzle / Go), and cinematic 3D sites with Next.js 16 + Babylon.js." data-zh="构建 NarraFork 自托管 AI Agent 协作平台（TypeScript / Bun / Hono / React 19 / Drizzle / Go）与 Next.js 16 + Babylon.js 电影级 3D 网站。">Built NarraFork, a self-hosted AI agent collaboration platform (TypeScript / Bun / Hono / React 19 / Drizzle / Go), and cinematic 3D sites with Next.js 16 + Babylon.js.</li>
+          <li data-en="Established reproducible engineering practices: secret scanning, CI structure checks, generated documentation, catalog and SemVer releases." data-zh="建立可复现的工程规范：密钥扫描、CI 结构校验、文档自动生成、机器可读目录与 SemVer 发布。">Established reproducible engineering practices: secret scanning, CI structure checks, generated documentation, catalog and SemVer releases.</li>
+        </ul>
+      </article>
+
+      <div class="metrics reveal">
+        <div class="metric"><strong>183</strong><span data-en="Projects delivered" data-zh="交付项目">Projects delivered</span></div>
+        <div class="metric"><strong>461k</strong><span data-en="AI-generated questions" data-zh="AI 生成题目">AI-generated questions</span></div>
+        <div class="metric"><strong>10.22M</strong><span data-en="Catalog rows" data-zh="目录数据行">Catalog rows</span></div>
+        <div class="metric"><strong>147</strong><span data-en="MCP tools built" data-zh="个 MCP 工具">MCP tools built</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="kicker">03</span>
+        <h2 class="section-title" data-en="Skills" data-zh="技术栈">Skills</h2>
+      </div>
+      <div class="skills reveal">
+        <div class="skill">
+          <h3 data-en="Languages" data-zh="编程语言">Languages</h3>
+          <p>Python · TypeScript · JavaScript · Go · Java · C# · PHP · Rust · Kotlin · C/C++ · SQL · MATLAB</p>
+        </div>
+        <div class="skill">
+          <h3 data-en="Frontend" data-zh="前端">Frontend</h3>
+          <p>Next.js 16 · React 19 · Vue 3 · uni-app · Tailwind CSS · Babylon.js · Three.js · Element Plus · Pinia · Vite · Electron</p>
+        </div>
+        <div class="skill">
+          <h3 data-en="Backend" data-zh="后端">Backend</h3>
+          <p>FastAPI · Flask · Express · Spring Boot 3 · Laravel 12 · Hono/Bun · Prisma · MyBatis-Plus · SQLAlchemy · Sa-Token</p>
+        </div>
+        <div class="skill">
+          <h3 data-en="Data & AI" data-zh="数据与 AI">Data &amp; AI</h3>
+          <p>MySQL · PostgreSQL · SQLite · Redis · ClickHouse · Parquet · OpenAI/Anthropic APIs · Whisper · OCR · ComfyUI · Qlib/LightGBM · NautilusTrader</p>
+        </div>
+        <div class="skill">
+          <h3 data-en="Desktop & Game" data-zh="桌面与游戏">Desktop &amp; Game</h3>
+          <p>PySide6 · Gradio · WPF (.NET 8) · WebView2 · Unity · Three.js + Electron</p>
+        </div>
+        <div class="skill">
+          <h3 data-en="Software Analysis & Tooling" data-zh="软件分析与工具">Software Analysis &amp; Tooling</h3>
+          <p>Python · C# WPF · Node.js · MCP · Playwright · Chrome Extensions · Docker · PyInstaller</p>
+        </div>
+        <div class="skill skill-wide">
+          <h3 data-en="DevOps" data-zh="DevOps">DevOps</h3>
+          <p>GitHub Actions · Docker Compose · systemd · nginx · Git · Conventional Commits · SemVer</p>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="section-head">
-        <span class="kicker">01</span>
-        <h2 data-en="About" data-zh="关于我">About</h2>
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="kicker">04</span>
+        <h2 class="section-title" data-en="About" data-zh="关于我">About</h2>
       </div>
       <div class="about-grid">
-        <div class="about-text">
+        <div class="about-text reveal">
           <p data-en="I'm a full-stack engineer with 4 years of hands-on experience building and shipping real products. Over the past four years I have delivered 183 projects across 11 domains — from multi-tenant medical, education and esports platforms to AI agent platforms, software analysis workbenches, large-scale data pipelines and cinematic 3D websites." data-zh="我是一名全栈工程师，拥有 4 年一线开发经验，专注端到端交付真实可用的产品。四年来完成 183 个项目、覆盖 11 个领域：从医疗、教育、电竞等商业全栈平台，到 AI Agent 平台、软件分析工作台、大规模数据流水线与电影级 3D 网站。">I'm a full-stack engineer with 4 years of hands-on experience building and shipping real products. Over the past four years I have delivered 183 projects across 11 domains — from multi-tenant medical, education and esports platforms to AI agent platforms, software analysis workbenches, large-scale data pipelines and cinematic 3D websites.</p>
           <p data-en="I work end to end: product requirements and architecture, backend and database design, web / mini-program / desktop frontends, AI integration, deployment and operations. I care about engineering discipline — reproducible pipelines, automated verification, secret scanning, documentation and semantic releases — and I keep every project documented, sanitized and verifiable in a private monorepo." data-zh="我习惯端到端负责：需求与架构、后端与数据库设计、Web / 小程序 / 桌面端、AI 能力接入、部署与运维；同时重视工程规范——可复现流水线、自动化校验、密钥扫描、文档与语义化发布，并把每个项目都整理进可验证的私有 Monorepo。">I work end to end: product requirements and architecture, backend and database design, web / mini-program / desktop frontends, AI integration, deployment and operations. I care about engineering discipline — reproducible pipelines, automated verification, secret scanning, documentation and semantic releases — and I keep every project documented, sanitized and verifiable in a private monorepo.</p>
         </div>
-        <aside class="card facts">
-          <h3 data-en="Quick Facts" data-zh="基本信息">Quick Facts</h3>
-          <ul>
+        <aside class="reveal">
+          <ul class="facts">
             <li><span data-en="Location" data-zh="所在地">Location</span><strong data-en="Hefei, China" data-zh="中国 · 合肥">Hefei, China</strong></li>
-            <li><span data-en="Experience" data-zh="经验">Experience</span><strong data-en="4 years · Full-Stack" data-zh="4 年 · 全栈">4 years · Full-Stack</strong></li>
-            <li><span data-en="Focus" data-zh="方向">Focus</span><strong data-en="AI · Full-Stack · Tooling · Data" data-zh="AI · 全栈 · 工具 · 数据">AI · Full-Stack · RE · Data</strong></li>
+            <li><span data-en="Experience" data-zh="经验">Experience</span><strong data-en="4 years · Full-stack" data-zh="4 年 · 全栈">4 years · Full-stack</strong></li>
+            <li><span data-en="Focus" data-zh="方向">Focus</span><strong data-en="AI · Full-stack · Tooling · Data" data-zh="AI · 全栈 · 工具 · 数据">AI · Full-stack · Tooling · Data</strong></li>
             <li><span data-en="Status" data-zh="状态">Status</span><strong class="ok" data-en="Open to opportunities" data-zh="可接受新机会">Open to opportunities</strong></li>
             <li><span data-en="Monorepo" data-zh="私有仓库">Monorepo</span><strong data-en="183 projects · 11 domains" data-zh="183 个项目 · 11 个领域">183 projects · 11 domains</strong></li>
           </ul>
@@ -96,185 +305,24 @@
       </div>
     </section>
 
-    <section id="experience" class="section">
-      <div class="section-head">
-        <span class="kicker">02</span>
-        <h2 data-en="Experience" data-zh="工作经历">Experience</h2>
-      </div>
-      <div class="timeline">
-        <article class="card timeline-item">
-          <div class="timeline-head">
-            <div>
-              <h3 data-en="Full-Stack Engineer" data-zh="全栈工程师">Full-Stack Engineer</h3>
-              <p class="org" data-en="Jinian Tech (寂念科技)" data-zh="寂念科技 · Jinian Tech">Jinian Tech (寂念科技)</p>
-            </div>
-            <span class="period" data-en="2022 — Present · 4 years" data-zh="2022 — 至今 · 4 年">2022 — Present · 4 years</span>
-          </div>
-          <ul class="bullets">
-            <li data-en="Delivered 180+ real-world projects end to end across education, healthcare, e-commerce, esports, finance, AI and developer tooling." data-zh="端到端交付 180+ 真实项目，覆盖教育、医疗、电商、电竞、金融、AI 与开发者工具。">Delivered 180+ real-world projects end to end across education, healthcare, e-commerce, esports, finance, AI and developer tooling.</li>
-            <li data-en="Built and operated a 37-module education question-bank platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank." data-zh="搭建并运营 37 个模块的教育题库平台：内容入库、OCR 解析、46 万道 AI 生成题、1022 万条目录数据、17,813 题知识点库。">Built and operated a 37-module education question-bank platform: content ingestion, OCR parsing, 461k AI-generated questions, 10.22M catalog records and a 17,813-question knowledge bank.</li>
-            <li data-en="Led full-stack delivery of multi-campus medical, smart-teaching, esports, CRM and SaaS platforms using Spring Boot, Express/Prisma, Laravel, Vue 3, uni-app and WeChat mini-programs." data-zh="主导医疗、智慧教学、电竞、CRM 与 SaaS 等多端全栈项目交付，技术栈覆盖 Spring Boot、Express/Prisma、Laravel、Vue 3、uni-app 与微信小程序。">Led full-stack delivery of multi-campus medical, smart-teaching, esports, CRM and SaaS platforms using Spring Boot, Express/Prisma, Laravel, Vue 3, uni-app and WeChat mini-programs.</li>
-            <li data-en="Designed and built RE-CC, a software analysis and developer tooling workbench with 87 Python tools (33.8k LOC), 147 MCP tools, a C# WPF console, a WebView2 desktop shell and 65 documented cases." data-zh="设计并实现 RE-CC 软件分析与开发者工具工作台：87 个 Python 工具（3.38 万行）、147 个 MCP 工具、C# WPF 多会话控制台、WebView2 桌面壳与 65 个实践案例。">Designed and built RE-CC, a software analysis and developer tooling workbench with 87 Python tools (33.8k LOC), 147 MCP tools, a C# WPF console, a WebView2 desktop shell and 65 documented cases.</li>
-            <li data-en="Built NarraFork, a self-hosted AI agent collaboration platform (TypeScript/Bun/Hono/React 19/Drizzle/Go), plus its upstream archive and de-branded variant." data-zh="构建 NarraFork 自托管 AI Agent 协作平台（TypeScript/Bun/Hono/React 19/Drizzle/Go），并整理上游归档与去品牌副本。">Built NarraFork, a self-hosted AI agent collaboration platform (TypeScript/Bun/Hono/React 19/Drizzle/Go), plus its upstream archive and de-branded variant.</li>
-            <li data-en="Built cinematic 3D websites with Next.js 16 + Babylon.js/Three.js and an AI site factory that produced 279 sites from 300 briefs (108 packaged)." data-zh="基于 Next.js 16 + Babylon.js/Three.js 构建电影级 3D 网站，并实现 AI 建站工厂：300 份 brief → 279 个站点 → 108 个成品站。">Built cinematic 3D websites with Next.js 16 + Babylon.js/Three.js and an AI site factory that produced 279 sites from 300 briefs (108 packaged).</li>
-            <li data-en="Established reproducible engineering practices: secret scanning, CI structure checks, generated documentation, catalog and SemVer releases." data-zh="建立可复现的工程规范：密钥扫描、CI 结构校验、文档自动生成、机器可读目录与 SemVer 发布。">Established reproducible engineering practices: secret scanning, CI structure checks, generated documentation, catalog and SemVer releases.</li>
-          </ul>
-        </article>
-      </div>
-      <div class="metrics">
-        <div class="metric"><strong>183</strong><span data-en="Projects delivered" data-zh="交付项目">Projects delivered</span></div>
-        <div class="metric"><strong>461k</strong><span data-en="AI-generated questions" data-zh="AI 生成题目">AI-generated questions</span></div>
-        <div class="metric"><strong>10.22M</strong><span data-en="Catalog rows" data-zh="目录数据行">Catalog rows</span></div>
-        <div class="metric"><strong>147</strong><span data-en="MCP tools built" data-zh="MCP 工具">MCP tools built</span></div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-head">
-        <span class="kicker">03</span>
-        <h2 data-en="Selected Projects" data-zh="精选项目">Selected Projects</h2>
-      </div>
-      <div class="project-grid">
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Software Analysis &amp; Tooling" data-zh="软件分析与工具">Software Analysis &amp; Tooling</span><span class="year">2026</span></div>
-          <h3>RE-CC Software Analysis Workbench</h3>
-          <p data-en="Modular software analysis workbench: 87 Python tools (33.8k LOC), 147 MCP tools, 46 UI tools, Anthropic↔OpenAI protocol interoperability bridge, C# WPF multi-session console, WebView2 desktop shell, Web IDE and 65 documented cases with 39/39 regression." data-zh="模块化软件分析工作台：87 个 Python 工具（3.38 万行）、147 个 MCP 工具、46 个 UI 工具、Anthropic↔OpenAI 协议互操作桥、C# WPF 多会话控制台、WebView2 桌面壳、Web IDE，以及 65 个实践案例与 39/39 回归。">Modular software analysis workbench: 87 Python tools (33.8k LOC), 147 MCP tools, 46 UI tools, Anthropic↔OpenAI protocol interoperability bridge, C# WPF multi-session console, WebView2 desktop shell, Web IDE and 65 documented cases with 39/39 regression.</p>
-          <div class="chips"><span>Python</span><span>C# WPF</span><span>Node.js</span><span>WebView2</span><span>MCP</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="AI Platform" data-zh="AI 平台">AI Platform</span><span class="year">2026</span></div>
-          <h3>NarraFork AI Agent Platform</h3>
-          <p data-en="Self-hosted AI agent collaboration platform: Narrator / Workspace / Project / knowledge base / plugins / remote executors / gateway. Includes upstream 0.9.9 archive and a de-branded Aetheris variant." data-zh="自托管 AI Agent 协作平台：Narrator / Workspace / Project / 知识库 / 插件 / 远程执行器 / Gateway，并包含上游 0.9.9 归档与 Aetheris 去品牌副本。">Self-hosted AI agent collaboration platform: Narrator / Workspace / Project / knowledge base / plugins / remote executors / gateway. Includes upstream 0.9.9 archive and a de-branded Aetheris variant.</p>
-          <div class="chips"><span>TypeScript</span><span>Bun</span><span>Hono</span><span>React 19</span><span>Drizzle</span><span>Go</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Education Technology" data-zh="教育科技">Education Technology</span><span class="year">2025</span></div>
-          <h3>Education Question Bank Platform</h3>
-          <p data-en="37-module education question-bank platform: content ingestion, OCR parsing, AI question generation (461k questions), 10.22M-record catalog and a 17,813-question knowledge bank." data-zh="37 个模块的教育题库平台：内容入库、OCR 解析、AI 批量出题（46 万道）、1022 万条目录数据与 17,813 题知识点库。">37-module education question-bank platform: content ingestion, OCR parsing, AI question generation (461k questions), 10.22M-record catalog and a 17,813-question knowledge bank.</p>
-          <div class="chips"><span>Python</span><span>SQLite/MySQL</span><span>Playwright</span><span>Chrome Extension</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Full-Stack · Healthcare" data-zh="全栈 · 医疗">Full-Stack · Healthcare</span><span class="year">2025</span></div>
-          <h3>Tonghui Rehab Medical Platform</h3>
-          <p data-en="Multi-campus children's rehabilitation platform: 4-role mini-program (134 pages), platform admin, official-account backend, website, 25 migrations and 88 deploy scripts." data-zh="多校区儿童康复全栈平台：四角色小程序（134 页）、平台后台、公众号后台、官网、25 个数据库迁移与 88 个部署脚本。">Multi-campus children's rehabilitation platform: 4-role mini-program (134 pages), platform admin, official-account backend, website, 25 migrations and 88 deploy scripts.</p>
-          <div class="chips"><span>Express 5</span><span>TypeScript</span><span>Prisma</span><span>MySQL</span><span>Vue 3</span><span>Mini-Program</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Full-Stack · Education" data-zh="全栈 · 教育">Full-Stack · Education</span><span class="year">2025</span></div>
-          <h3>Weihua Smart Teaching System</h3>
-          <p data-en="Delivered smart-teaching system: five learning-loop kernels (state machine, three-way arbitration, dual snapshots, event batching, mastery), 44 tables, 50 smoke checks and Docker Compose." data-zh="交付级智慧教学系统：五内核学习闭环（状态机 / 三路仲裁 / 双快照 / 事件攒批 / 掌握度）、44 张表、50 项冒烟检查与 Docker Compose。">Delivered smart-teaching system: five learning-loop kernels (state machine, three-way arbitration, dual snapshots, event batching, mastery), 44 tables, 50 smoke checks and Docker Compose.</p>
-          <div class="chips"><span>Spring Boot 3.2</span><span>MyBatis-Plus</span><span>Sa-Token</span><span>Redis</span><span>Vue 3</span><span>uni-app</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Full-Stack · Esports" data-zh="全栈 · 电竞">Full-Stack · Esports</span><span class="year">2025</span></div>
-          <h3>Dongdong Esports Platform</h3>
-          <p data-en="Esports club platform: mini-program client, 40-page admin dashboard, 54 services / 46 migrations, official-account automation and an Electron desktop app." data-zh="电竞俱乐部平台：小程序客户端、40 页管理后台、54 个服务 / 46 个迁移、公众号自动化与 Electron 桌面端。">Esports club platform: mini-program client, 40-page admin dashboard, 54 services / 46 migrations, official-account automation and an Electron desktop app.</p>
-          <div class="chips"><span>uni-app</span><span>Vue 3</span><span>Express</span><span>Knex</span><span>MySQL</span><span>Electron</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Web · 3D" data-zh="Web · 3D">Web · 3D</span><span class="year">2026</span></div>
-          <h3>Jinian Cinematic 3D Site + AI Site Factory</h3>
-          <p data-en="Cinematic 3D company site (persistent Babylon canvas, camera director, liquid-glass shader, 3D subtitles) plus an AI site factory: 300 briefs → 279 sites → 108 packaged sites." data-zh="电影级 3D 品牌官网（持久 Babylon 画布、镜头导演、液态玻璃着色器、3D 字幕）与 AI 建站工厂：300 份 brief → 279 个站点 → 108 个成品站。">Cinematic 3D company site (persistent Babylon canvas, camera director, liquid-glass shader, 3D subtitles) plus an AI site factory: 300 briefs → 279 sites → 108 packaged sites.</p>
-          <div class="chips"><span>Next.js 16</span><span>React 19</span><span>Babylon.js 9</span><span>Tailwind 4</span><span>Python</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Personal OS" data-zh="个人系统">Personal OS</span><span class="year">2025</span></div>
-          <h3>LifeOS · Life River</h3>
-          <p data-en="Local-first life-recording system: append-only facts across seven domains, 21 routers / 81 operations, 12 migrations, 38 KB contract tests and backup/restore drills." data-zh="本地优先的人生记录系统：七域事实只追加、21 个路由 / 81 个操作、12 个迁移、38 KB 契约测试与备份还原演练。">Local-first life-recording system: append-only facts across seven domains, 21 routers / 81 operations, 12 migrations, 38 KB contract tests and backup/restore drills.</p>
-          <div class="chips"><span>FastAPI</span><span>asyncmy</span><span>MySQL 8</span><span>Vanilla JS</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Quant · Finance" data-zh="量化 · 金融">Quant · Finance</span><span class="year">2025</span></div>
-          <h3>Aquant Quant Trading</h3>
-          <p data-en="A-share real-time quant and systematic trading system: market data engineering, feature/strategy/risk/paper-trading/backtest pipeline, web dashboard and a stock knowledge graph." data-zh="A 股实时量化与系统化交易系统：全市场行情数据、特征 / 策略 / 风控 / 模拟交易 / 回测流水线、Web 仪表盘与股票知识图谱。">A-share real-time quant and systematic trading system: market data engineering, feature/strategy/risk/paper-trading/backtest pipeline, web dashboard and a stock knowledge graph.</p>
-          <div class="chips"><span>Python</span><span>NautilusTrader</span><span>QMT/xtquant</span><span>TDX</span><span>Qlib/LightGBM</span><span>FastAPI</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Desktop Tooling" data-zh="桌面工具">Desktop Tooling</span><span class="year">2025</span></div>
-          <h3>CNMO Multithread Downloader</h3>
-          <p data-en="Multi-thread downloader v5–v8 with AI tool interface, local HTTP API, MCP server and WebUI: 16–128 threads, task cards, resumable downloads and a local API security model." data-zh="多线程下载器 v5–v8：AI 工具接口、本地 HTTP API、MCP 服务与 WebUI；16–128 线程、任务卡片、断点续传与本地 API 安全模型。">Multi-thread downloader v5–v8 with AI tool interface, local HTTP API, MCP server and WebUI: 16–128 threads, task cards, resumable downloads and a local API security model.</p>
-          <div class="chips"><span>Python</span><span>SQLite</span><span>JS/HTML</span><span>MCP</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Video Automation" data-zh="视频自动化">Video Automation</span><span class="year">2025</span></div>
-          <h3>Weidu Video Toolbox</h3>
-          <p data-en="All-in-one automatic video editing toolbox (~47k LOC): download, subtitle extraction/removal, vocal separation, AI rewrite, dubbing, clip matching and Jianying draft generation." data-zh="全自动剪辑工具箱（约 4.7 万行）：下载、字幕提取 / 消除、人声分离、AI 改写、配音、视频匹配与剪映草稿生成。">All-in-one automatic video editing toolbox (~47k LOC): download, subtitle extraction/removal, vocal separation, AI rewrite, dubbing, clip matching and Jianying draft generation.</p>
-          <div class="chips"><span>Python</span><span>Gradio</span><span>ffmpeg</span><span>Whisper/OCR</span><span>Jianying</span></div>
-        </article>
-
-        <article class="card project">
-          <div class="project-top"><span class="tag" data-en="Full-Stack · Health" data-zh="全栈 · 健康">Full-Stack · Health</span><span class="year">2025</span></div>
-          <h3>HM Platform Health Management</h3>
-          <p data-en="Health management middle platform: 99 tables, 392 operations, 353 tests, chaos/load/security reviews and an Android APK." data-zh="健康管理中台：99 张表、392 个操作、353 项测试、混沌 / 压测 / 安全审查与 Android APK。">Health management middle platform: 99 tables, 392 operations, 353 tests, chaos/load/security reviews and an Android APK.</p>
-          <div class="chips"><span>Node 24</span><span>TypeScript</span><span>uni-app</span><span>Capacitor</span><span>MySQL</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-head">
-        <span class="kicker">04</span>
-        <h2 data-en="Technical Skills" data-zh="技术栈">Technical Skills</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="card skill-group">
-          <h3 data-en="Languages" data-zh="编程语言">Languages</h3>
-          <div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Go</span><span>Java</span><span>C#</span><span>PHP</span><span>Rust</span><span>Kotlin</span><span>C/C++</span><span>SQL</span><span>MATLAB</span><span>Shell</span></div>
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div class="reveal">
+          <h2 data-en="Let's build something." data-zh="期待与你合作。">Let's build something.</h2>
+          <p data-en="Open to full-stack and AI engineering opportunities. Reach out by email or GitHub." data-zh="欢迎全栈 / AI 工程岗位机会，邮件或 GitHub 联系我。">Open to full-stack and AI engineering opportunities. Reach out by email or GitHub.</p>
         </div>
-        <div class="card skill-group">
-          <h3 data-en="Frontend" data-zh="前端">Frontend</h3>
-          <div class="chips"><span>Next.js 16</span><span>React 19</span><span>Vue 3</span><span>uni-app</span><span>Tailwind CSS</span><span>Babylon.js</span><span>Three.js</span><span>Element Plus</span><span>Pinia</span><span>Vite</span><span>Electron</span></div>
-        </div>
-        <div class="card skill-group">
-          <h3 data-en="Backend" data-zh="后端">Backend</h3>
-          <div class="chips"><span>FastAPI</span><span>Flask</span><span>Express</span><span>Spring Boot 3</span><span>Laravel 12</span><span>Hono/Bun</span><span>Prisma</span><span>MyBatis-Plus</span><span>SQLAlchemy</span><span>Sa-Token</span></div>
-        </div>
-        <div class="card skill-group">
-          <h3 data-en="Data & AI" data-zh="数据与 AI">Data &amp; AI</h3>
-          <div class="chips"><span>MySQL</span><span>MariaDB</span><span>PostgreSQL</span><span>SQLite</span><span>Redis</span><span>ClickHouse</span><span>Parquet</span><span>OpenAI/Anthropic APIs</span><span>Whisper</span><span>PaddleOCR/RapidOCR</span><span>ComfyUI</span><span>Qlib/LightGBM</span><span>NautilusTrader</span></div>
-        </div>
-        <div class="card skill-group">
-          <h3 data-en="Desktop & Game" data-zh="桌面与游戏">Desktop &amp; Game</h3>
-          <div class="chips"><span>PySide6</span><span>PyQt5</span><span>CustomTkinter</span><span>Gradio</span><span>WPF (.NET 8)</span><span>WebView2</span><span>Unity</span><span>Three.js + Electron</span></div>
-        </div>
-        <div class="card skill-group">
-          <h3 data-en="Software Analysis & Tooling" data-zh="软件分析与工具">Software Analysis &amp; Tooling</h3>
-          <div class="chips"><span>Python</span><span>C# WPF</span><span>Node.js</span><span>WebView2</span><span>MCP</span><span>Playwright</span><span>Chrome Extensions</span><span>Docker</span><span>PyInstaller</span></div>
-        </div>
-        <div class="card skill-group">
-          <h3 data-en="DevOps" data-zh="DevOps">DevOps</h3>
-          <div class="chips"><span>GitHub Actions</span><span>Docker Compose</span><span>systemd</span><span>nginx</span><span>Git</span><span>Conventional Commits</span><span>SemVer</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="card contact">
-        <h2 data-en="Let's build something great." data-zh="期待与你合作。">Let's build something great.</h2>
-        <p data-en="Open to full-stack and AI engineering opportunities. Check my GitHub for releases and more work." data-zh="欢迎全栈 / AI 工程岗位机会。更多作品与发布版本见 GitHub。">Open to full-stack and AI engineering opportunities. Check my GitHub for releases and more work.</p>
-        <div class="hero-actions center">
-          <a class="btn primary" href="https://github.com/CN-MO" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn ghost" href="https://github.com/CN-MO/recc-releases" target="_blank" rel="noopener" data-en="RE-CC Releases" data-zh="RE-CC 发布版">RE-CC Releases</a>
+        <div class="contact-actions reveal">
+          <a class="btn btn-solid" href="mailto:2065298195@qq.com">2065298195@qq.com</a>
+          <a class="btn btn-line" href="https://github.com/CN-MO" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-line" href="https://github.com/CN-MO/recc-releases" target="_blank" rel="noopener" data-en="RE-CC Releases" data-zh="RE-CC 发布版">RE-CC Releases</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <span>© 2026 CN-MO</span>
-    <span class="dot">·</span>
-    <span data-en="Full-Stack Engineer · 4 years of experience" data-zh="全栈工程师 · 4 年开发经验">Full-Stack Engineer · 4 years of experience</span>
-    <span class="dot">·</span>
+    <span data-en="Full-Stack Engineer · Hefei, China" data-zh="全栈工程师 · 中国合肥">Full-Stack Engineer · Hefei, China</span>
     <a href="https://github.com/CN-MO/CN-MO.github.io" target="_blank" rel="noopener" data-en="Source" data-zh="源码">Source</a>
   </footer>
 

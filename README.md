@@ -4,9 +4,14 @@ Single-page resume for **CN-MO · Full-Stack Engineer (4 years of experience)**,
 
 **Live:** https://cn-mo.github.io/
 
+## Design
+
+Editorial / print-inspired: warm paper background, ink typography, Instrument Serif display with italic accents, hairline rules, numbered project index, self-hosted fonts (no external requests).
+
 ## Features
 
 - Bilingual (English / 中文) with a one-click language toggle and `localStorage` persistence
+- Light / dark theme toggle (default light)
 - Responsive layout (desktop / tablet / mobile)
 - Print-friendly stylesheet — use **Download PDF** (or `Ctrl/Cmd + P`) for a clean A4 resume
 - Zero dependencies, zero build step — plain HTML, CSS and JavaScript
@@ -16,8 +21,10 @@ Single-page resume for **CN-MO · Full-Stack Engineer (4 years of experience)**,
 
 ```
 index.html    Page content (data-en / data-zh attributes for i18n)
-styles.css    Dark theme, responsive layout, print styles
-script.js     Language toggle, print button, reveal-on-scroll
+styles.css    Paper / ink theme, dark mode, responsive layout, print styles
+script.js     Language toggle, theme toggle, header state, reveal-on-scroll
+fonts/        Self-hosted woff2 (Instrument Serif, Inter, JetBrains Mono)
+og-image.png  1200×630 social preview
 ```
 
 ## Local preview
